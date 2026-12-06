@@ -1,7 +1,7 @@
 {
-  "versionCode": 52208,
-  "versionName": "5.22.8",
-  "apkUrl": "https://github.com/TechSuperJunior/htv8-banners/releases/download/v5.22.8/HLauncher_Online_5.22.8_TESTE.apk",
-  "sha256": "20873f00fbd86aecfb2ec3f33e568c4b25f13015b421b2497a7a86d35ac63b8e",
-  "novidades": "Correcao do alinhamento do rodape ao selecionar, fonte maior do site nos temas e melhorias na instalacao de atualizacoes."
+  "versionCode": 52209,
+  "versionName": "5.22.9",
+  "apkUrl": "https://github.com/TechSuperJunior/htv8-banners/releases/download/v5.22.9/HLauncher_Online_5.22.9_TESTE.apk",
+  "sha256": "e8e825ccc36ca515be46ab77b4ac81d12c0e43ac2e3136212a7adb9a9d4a0468",
+  "novidades": "Restauração das cores ao voltar dos aplicativos, ícones com cantos arredondados e ajuste da largura do rodapé."
 }
