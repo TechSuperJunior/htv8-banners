@@ -1,7 +1,7 @@
 {
-  "versionCode": 52209,
-  "versionName": "5.22.9",
-  "apkUrl": "https://github.com/TechSuperJunior/htv8-banners/releases/download/v5.22.9/HLauncher_Online_5.22.9_TESTE.apk",
-  "sha256": "e8e825ccc36ca515be46ab77b4ac81d12c0e43ac2e3136212a7adb9a9d4a0468",
-  "novidades": "Restauração das cores ao voltar dos aplicativos, ícones com cantos arredondados e ajuste da largura do rodapé."
+  "versionCode": 52210,
+  "versionName": "5.22.10",
+  "apkUrl": "https://github.com/TechSuperJunior/htv8-banners/releases/download/v5.22.10/HLauncher_Online_5.22.10_TESTE.apk",
+  "sha256": "49200c6df819c00bc2dd1c0c348a7b0ff0e459decd5432eeaecafe2603f6e5b9",
+  "novidades": "Correção da transparência dos cartões ao voltar dos aplicativos e retorno do efeito de vidro e brilho no rodapé. Ícones arredondados mantidos."
 }
